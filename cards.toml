@@ -47,6 +47,15 @@ lang = "C++20 · Qt6"
 text = "One cursor, keyboard and clipboard across a network of screens: Linux, Windows, Android."
 
 [[card]]
+id = "xnote"
+kind = "small"
+title = "xnote"
+universe = "xnote"
+made = "ai-made"
+lang = "C++20"
+text = "Next x tool on the same base: C++20, libutils, CI/CD, signed packages, docs. Its features are on the way."
+
+[[card]]
 id = "context-forge"
 kind = "large"
 title = "context-forge"
