@@ -96,7 +96,7 @@
 > sudo dnf install xstyle xdesk xmouse
 > ```
 
-<p align="center">
+<p align="left">
 <a href="https://github.com/TsukiNi22/xstyle"><img src="assets/xstyle-dark.svg" width="32%" alt="xstyle"></a>
 <a href="https://github.com/TsukiNi22/xdesk"><img src="assets/xdesk-dark.svg" width="32%" alt="xdesk"></a>
 <a href="https://github.com/TsukiNi22/xmouse"><img src="assets/xmouse-dark.svg" width="32%" alt="xmouse"></a>
