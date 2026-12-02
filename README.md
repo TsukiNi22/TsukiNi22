@@ -89,7 +89,7 @@
 ## Xartania Suite
 
 > [!TIP]
-> The x tools, on the same base (C++20, libutils, my style, CI and packages): xstyle checks the code, xdesk reaches a remote desktop, xmouse shares one cursor across the screens, xnote is on its way. In my-universe too:
+> The x tools, on the same base (C++20, libutils, my style, CI and packages): xstyle checks the code, xdesk reaches a remote desktop, xmouse shares one cursor across the screens, xnote is on its way and xcluster runs many Claude Code sessions at once. In my-universe too:
 >
 > ```bash
 > curl -fsSL https://tsukini22.github.io/my-universe/install.sh | bash -s -- --only xstyle,xdesk,xmouse,xnote
@@ -101,6 +101,7 @@
 <a href="https://github.com/TsukiNi22/xdesk"><img src="assets/xdesk-dark.svg" width="32%" alt="xdesk"></a>
 <a href="https://github.com/TsukiNi22/xmouse"><img src="assets/xmouse-dark.svg" width="32%" alt="xmouse"></a>
 <a href="https://github.com/TsukiNi22/xnote"><img src="assets/xnote-dark.svg" width="32%" alt="xnote"></a>
+<a href="https://github.com/TsukiNi22/xcluster"><img src="assets/xcluster-dark.svg" width="32%" alt="xcluster"></a>
 </p>
 
 ## Activity
