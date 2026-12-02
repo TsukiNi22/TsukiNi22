@@ -56,6 +56,15 @@ lang = "C++20"
 text = "Next x tool on the same base: C++20, libutils, CI/CD, signed packages, docs. Its features are on the way."
 
 [[card]]
+id = "xcluster"
+kind = "small"
+title = "xcluster"
+universe = "xcluster"
+made = "ai-made"
+lang = "C++20 · Qt6"
+text = "Many Claude Code sessions at once: terminal, window, web page or phone, driven by text or voice."
+
+[[card]]
 id = "context-forge"
 kind = "large"
 title = "context-forge"
