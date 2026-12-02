@@ -92,8 +92,8 @@
 > The x tools, on the same base (C++20, libutils, my style, CI and packages): xstyle checks the code, xdesk reaches a remote desktop, xmouse shares one cursor across the screens, xnote is on its way and xcluster runs many Claude Code sessions at once. In my-universe too:
 >
 > ```bash
-> curl -fsSL https://tsukini22.github.io/my-universe/install.sh | bash -s -- --only xstyle,xdesk,xmouse,xnote
-> sudo dnf install xstyle xdesk xmouse xnote
+> curl -fsSL https://tsukini22.github.io/my-universe/install.sh | bash -s -- --only xstyle,xdesk,xmouse,xnote,xcluster
+> sudo dnf install xstyle xdesk xmouse xnote xcluster
 > ```
 
 <p align="left">
