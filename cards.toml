@@ -1,6 +1,6 @@
 # Cards of the profile README: one [[card]] per project, rendered in assets/ by scripts/cards.py
 #
-# kind = "large" (2 per row), "small" (3 per row) or "row" (one line of the list, in order)
+# kind = "large" (2 per row), "small" (3 per row), "wide" (full width, low: above a group of cards) or "row" (one line of the list, in order)
 # pin = true: also a small copy <id>-pin for the Pinned section
 # universe = name of the package in my-universe: version, pre-release, formats and category are read from its index.json
 #            (with made = "...", a new package not in my-universe yet is drawn without its version)
@@ -75,10 +75,11 @@ text = "Forges the output of a command (C++ compilers first) with rules, plugins
 [[card]]
 id = "libasmatic"
 kind = "large"
+pin = true
 title = "libasmatic"
 universe = "libasmatic"
-lang = "x86-64 asm"
-text = "x86-64 NASM static library without libc: its own `_start`, init / fini arrays, strings, arrays and a C header"
+lang = "x86_64 asm"
+text = "x86-64 NASM static library, no dependency at all: its own `_start`, init / fini arrays and a C header"
 
 [[card]]
 id = "xstyle"
@@ -90,13 +91,12 @@ text = "Checker and fixer of my coding style: C++20 / libutils, Python, shell, R
 
 [[card]]
 id = "my-universe"
-kind = "large"
-pin = true
+kind = "wide"
 title = "my-universe"
 lang = "Python"
 made = "ai-made"
 tags = ["dnf", "apt", "pacman"]
-text = "All my packages in signed dnf / apt / pacman repositories, with a catalog and a CLI, checked every day"
+text = "All my packages in signed repositories, a catalog and a CLI"
 
 [[card]]
 id = "c2dmp-hsm"
