@@ -47,7 +47,7 @@ THEMES = { # one dark theme: the same look on the light and the dark GitHub them
         "sky1": "#070b1d", "sky2": "#121a4a", "sky3": "#0d1117",
     },
 }
-LANG_COLORS = {"C++20": "#f34b7d", "C": "#a8b9cc", "x86_64": "#c08b3e", "Python": "#3572a5", "Shell": "#89e051", "Dockerfile": "#2496ed",
+LANG_COLORS = {"C++20": "#f34b7d", "C": "#a8b9cc", "x86_64": "#e8743b", "Python": "#3572a5", "Shell": "#89e051", "Dockerfile": "#2496ed",
                "Lua": "#000080", "Skills": "#2e48f7", "Config": "#2e48f7"}
 SIZES = {"large": (420, 172), "small": (276, 124), "row": (860, 48), "wide": (860, 76)}
 ROW_GAP = 5 # space between two lines of the list on GitHub, in SVG units
