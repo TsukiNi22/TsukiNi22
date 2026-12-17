@@ -49,7 +49,7 @@ THEMES = { # one dark theme: the same look on the light and the dark GitHub them
 }
 LANG_COLORS = {"C++20": "#f34b7d", "C": "#a8b9cc", "x86_64": "#c08b3e", "Python": "#3572a5", "Shell": "#89e051", "Dockerfile": "#2496ed",
                "Lua": "#000080", "Skills": "#2e48f7", "Config": "#2e48f7"}
-SIZES = {"large": (420, 172), "small": (276, 124), "row": (860, 48)}
+SIZES = {"large": (420, 172), "small": (276, 124), "row": (860, 48), "wide": (860, 76)}
 ROW_GAP = 5 # space between two lines of the list on GitHub, in SVG units
 STAR_SIZES = (2.8, 3.8, 5.0, 6.6) # size of the stars of the contribution sky, by level
 
@@ -278,6 +278,8 @@ def banner(profile: dict, packages: int, theme: dict, name: str) -> str: # Heade
 
 ##### Cards #####
 def card(entry: dict, info: dict | None, theme: dict) -> str: # One project card
+    if entry["kind"] == "wide":
+        return wide(entry, info, theme)
     width, height = SIZES[entry["kind"]]
     large = entry["kind"] == "large"
     rng = random.Random(entry["id"])
@@ -333,6 +335,44 @@ def card(entry: dict, info: dict | None, theme: dict) -> str: # One project card
             body += svg
             x += w + 6
     body += "</g>"
+    return svg_document(width, height, body)
+
+def wide(entry: dict, info: dict | None, theme: dict) -> str: # Full width and low card: title and text on the left, tags on the right
+    width, height = SIZES["wide"]
+    rng = random.Random(entry["id"])
+    lang = entry.get("lang", "")
+    lang_color = LANG_COLORS.get(lang.split(" ")[0], theme["accent"])
+    body = (f'<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{theme["card"]}"/>'
+            f'<stop offset="1" stop-color="{theme["card2"]}"/></linearGradient>'
+            f'<clipPath id="clip"><rect width="{width}" height="{height}" rx="12"/></clipPath></defs>'
+            f'<rect x=".5" y=".5" width="{width - 1}" height="{height - 1}" rx="12" fill="url(#bg)" stroke="{theme["border"]}"/>'
+            f'<g clip-path="url(#clip)">{stars(rng, 30, width, height, theme["star"], 30, light=(0.12, 0.35), sizes=(0.5, 0.7, 0.9))}'
+            f'{nebula(rng, width, height, theme)}{shooting_star(rng, width, height, theme)}'
+            f'<rect width="4" height="{height}" fill="{lang_color}"/></g>')
+
+    # Tags on the right, from the right edge: made, formats or custom tags, then the language
+    made = info["category"] if info else entry.get("made", "")
+    tags: list[tuple[str, str]] = [(made, theme["hand"] if made == "hand-made" else theme["ai"])] if made else []
+    formats = list(info["formats"]) if info else []
+    tags += [(" · ".join(formats), theme["muted"])] if formats else [(t, theme["muted"]) for t in entry.get("tags", [])]
+    if info and info.get("version"):
+        tags.insert(0, (f'v{info["version"].split("-")[0]}', theme["accent"]))
+    x = width - 18.0
+    pills = ""
+    for label, color in reversed(tags):
+        x -= text_width(label, 11, True) + 18
+        svg, _ = pill(x, 28, label, color, theme)
+        pills += svg
+        x -= 6
+    x -= text_width(lang, 12) + 4
+    pills += (f'<circle cx="{x - 10:.1f}" cy="38" r="5" fill="{lang_color}"/>'
+              f'<text x="{x:.1f}" y="42" font-size="12" fill="{theme["muted"]}">{escape(lang)}</text>')
+
+    # Title and one line of text on the left
+    line = wrap(entry["text"], 13, x - 22 - 40, 1)[0]
+    spans, _ = inline_code(line, False, theme)
+    body += (f'<g><text x="22" y="32" font-size="18" font-weight="700" fill="{theme["text"]}">{escape(entry["title"])}</text>'
+             f'<text x="22" y="56" font-size="13" fill="{theme["muted"]}">{spans}</text>{pills}</g>')
     return svg_document(width, height, body)
 
 def row(entry: dict, index: int, theme: dict, sky_of: dict) -> str: # One line of the project list
