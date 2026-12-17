@@ -73,6 +73,14 @@ lang = "C++20"
 text = "Forges the output of a command (C++ compilers first) with rules, plugins and an ollama model, falls back to the raw output."
 
 [[card]]
+id = "libasmatic"
+kind = "large"
+title = "libasmatic"
+universe = "libasmatic"
+lang = "x86-64 asm"
+text = "x86-64 NASM static library without libc: its own `_start`, init / fini arrays, strings, arrays and a C header"
+
+[[card]]
 id = "xstyle"
 kind = "small"
 title = "xstyle"
@@ -124,7 +132,7 @@ kind = "small"
 pin = true
 title = "docker-image"
 lang = "Dockerfile"
-text = "The images every CI of mine runs in: ci, unit-tests, package, git"
+text = "The images every CI of mine runs in: ci, unit-tests, package, global, pruned"
 
 [[card]]
 id = "ai-utils"
