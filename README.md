@@ -9,7 +9,7 @@
 </div>
 
 ### About me
-- I build my own tools from scratch (working... mostly o_o), with as few dependencies as possible: a C++20 library ([libutils](https://github.com/TsukiNi22/libutils)), a neural network library, a programming language, a shell, a text editor...
+- I build my own tools from scratch (working... mostly o_o), with as few dependencies as possible: a C++20 library ([libutils](https://github.com/TsukiNi22/libutils)), an x86-64 NASM library without libc ([libasmatic](https://github.com/TsukiNi22/libasmatic)), a neural network library, a programming language, a shell, a text editor...
 - Every project follows the same way of working: CMake + `clang++`, GoogleTest, my own coding style checked by [xstyle](https://github.com/TsukiNi22/xstyle), CI/CD in my own [Docker images](https://github.com/TsukiNi22/docker-image), signed RPM / DEB / Arch packages and an HTML doc on GitHub Pages.
 - Daily driver: Fedora on Wayland ([wayland-desktop](https://github.com/TsukiNi22/wayland-desktop), set up by [dump](https://github.com/TsukiNi22/dump)).
 - Owner of [Xartania Game](https://www.roblox.com/communities/14006959/Xartania) (Roblox, Luau).
@@ -37,7 +37,7 @@
 > ```bash
 > # register every package repository, then install (or: apt install / pacman -S)
 > curl -fsSL https://tsukini22.github.io/my-universe/install.sh | bash -s
-> sudo dnf install libutils libbrain context-forge
+> sudo dnf install libutils libbrain context-forge libasmatic
 > ```
 
 <p align="center">
@@ -45,6 +45,7 @@
 <a href="https://tsukini22.github.io/my-universe/"><img src="assets/my-universe-dark.svg" width="49%" alt="my-universe"></a>
 <a href="https://github.com/TsukiNi22/banana-brain"><img src="assets/banana-brain-dark.svg" width="49%" alt="banana-brain"></a>
 <a href="https://github.com/TsukiNi22/context-forge"><img src="assets/context-forge-dark.svg" width="49%" alt="context-forge"></a>
+<a href="https://github.com/TsukiNi22/libasmatic"><img src="assets/libasmatic-dark.svg" width="49%" alt="libasmatic"></a>
 </p>
 
 <p align="center"><sub><b>hand-made</b>: written by hand, the AI only helped · <b>ai-made</b>: mostly written with an AI, on top of my skills and style in <a href="https://github.com/TsukiNi22/ai-utils">ai-utils</a> · versions updated every week from my-universe</sub></p>
