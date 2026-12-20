@@ -1,4 +1,4 @@
-<img src="assets/banner-dark.svg" width="100%" alt="Tsukini - アイスクリームと申します - C++20 libraries, Linux tooling, low-level &amp; embedded dev">
+<img src="assets/banner-dark.svg" width="100%" alt="TsukiNi - アイスクリームと申します - C++20 libraries, Linux tooling, low-level &amp; embedded dev">
 
 <div align="center">
 
